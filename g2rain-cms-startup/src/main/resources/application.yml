@@ -45,16 +45,6 @@ mybatis:
     cache-enabled: true
     jdbc-type-for-null: NULL
 
-g2rain:
-  web:
-    login-guard-interceptor-enabled: false
-    identity-param-injector-enabled: false
-    global-exception-filter-use-custom-json: true
-    enable-result-mixin-filter: true
-  data:
-    isolation:
-      enabled: true
-
 logging:
   level:
     com.g2rain.cms.dao: DEBUG
