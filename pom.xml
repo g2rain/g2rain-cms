@@ -9,7 +9,7 @@
     </parent>
     <groupId>com.g2rain</groupId>
     <artifactId>g2rain-cms</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <packaging>pom</packaging>
     <name>G2rain CMS</name>
     <description>G2rain CMS content-management domain service.</description>
