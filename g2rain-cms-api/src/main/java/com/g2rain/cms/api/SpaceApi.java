@@ -7,9 +7,8 @@ import com.g2rain.cms.dto.SpaceSelectDto;
 import com.g2rain.cms.vo.SpaceVo;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
-import org.springframework.web.bind.annotation.GetMapping;
-
 import java.util.List;
+import org.springframework.web.service.annotation.GetExchange;
 
 
 /**
@@ -27,7 +26,7 @@ public interface SpaceApi {
      * @param selectDto 查询条件DTO
      * @return 数据列表
      */
-    @GetMapping("/list")
+    @GetExchange("/list")
     @Operation(summary = "查询内容空间列表", description = "按查询条件筛选内容空间，不分页返回列表")
     Result<List<SpaceVo>> selectList(SpaceSelectDto selectDto);
 
@@ -37,7 +36,7 @@ public interface SpaceApi {
      * @param selectDto 查询条件DTO（包含分页参数）
      * @return 分页数据
      */
-    @GetMapping("/page")
+    @GetExchange("/page")
     @Operation(summary = "分页查询内容空间", description = "按查询条件筛选内容空间并分页，含总数与当前页数据")
     Result<PageData<SpaceVo>> selectPage(PageSelectListDto<SpaceSelectDto> selectDto);
 }

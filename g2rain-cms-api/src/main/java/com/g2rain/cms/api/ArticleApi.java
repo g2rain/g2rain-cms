@@ -7,9 +7,8 @@ import com.g2rain.cms.dto.ArticleSelectDto;
 import com.g2rain.cms.vo.ArticleVo;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
-import org.springframework.web.bind.annotation.GetMapping;
-
 import java.util.List;
+import org.springframework.web.service.annotation.GetExchange;
 
 
 /**
@@ -27,7 +26,7 @@ public interface ArticleApi {
      * @param selectDto 查询条件DTO
      * @return 数据列表
      */
-    @GetMapping("/list")
+    @GetExchange("/list")
     @Operation(summary = "查询文章表列表", description = "根据查询条件返回文章表列表")
     Result<List<ArticleVo>> selectList(ArticleSelectDto selectDto);
 
@@ -37,7 +36,7 @@ public interface ArticleApi {
      * @param selectDto 查询条件DTO（包含分页参数）
      * @return 分页数据
      */
-    @GetMapping("/page")
+    @GetExchange("/page")
     @Operation(summary = "分页查询文章表列表", description = "分页查询文章表列表")
     Result<PageData<ArticleVo>> selectPage(PageSelectListDto<ArticleSelectDto> selectDto);
 }
