@@ -1,4 +1,4 @@
-package com.g2rain.config;
+package com.g2rain.cms.config;
 
 
 import com.g2rain.common.model.PageSelectListDto;

@@ -69,7 +69,7 @@
                         <image>ghcr.io/g2rain/g2rain-cms:${project.version}</image>
                     </to>
                     <container>
-                        <mainClass>com.g2rain.Application</mainClass>
+                        <mainClass>com.g2rain.cms.Application</mainClass>
                         <ports>
                             <port>8080</port>
                         </ports>

@@ -54,7 +54,7 @@ domains:
   - article-tag-relation
 
 runtime:
-  mainClass: com.g2rain.Application
+  mainClass: com.g2rain.cms.Application
   serviceName: g2rain-cms
   defaultPort: 8080
   defaultProfile: dev

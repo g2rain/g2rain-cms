@@ -1,4 +1,4 @@
-package com.g2rain.config;
+package com.g2rain.cms.config;
 
 
 import org.apache.coyote.AbstractProtocol;

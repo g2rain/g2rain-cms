@@ -13,7 +13,7 @@ java -jar g2rain-cms-startup/target/g2rain-cms-startup-1.0.0.jar
 ./build.sh 1.0.0 local
 ```
 
-脚本先执行完整 `mvn clean install`（其中包含 `verify` 阶段），再在 Startup 模块使用 Jib 的 `dockerBuild` 构建 `ghcr.io/g2rain/g2rain-cms:1.0.0` 到本地 Docker daemon。它使用镜像仓库中的 Eclipse Temurin `25.0.4.1_1-jre` 基础镜像、`com.g2rain.Application` 入口和声明端口 `8080`；CI 在同一 Startup Jib 配置上执行 `jib:build`。
+脚本先执行完整 `mvn clean install`（其中包含 `verify` 阶段），再在 Startup 模块使用 Jib 的 `dockerBuild` 构建 `ghcr.io/g2rain/g2rain-cms:1.0.0` 到本地 Docker daemon。它使用镜像仓库中的 Eclipse Temurin `25.0.4.1_1-jre` 基础镜像、`com.g2rain.cms.Application` 入口和声明端口 `8080`；CI 在同一 Startup Jib 配置上执行 `jib:build`。
 
 ## GHCR 发布与拉取
 
